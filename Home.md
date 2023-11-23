@@ -11,6 +11,9 @@ Quelques critères et spécifications donc :
 * La batterie dans la pelleteuse est aujourd'hui une 73314756 (une 12V-135Ah-1000CCA). La marque Varta en propose une à 235€ sur internet, elle coutait 239€ en 2017. Cela fait un pack complet pour 470€ environ en polmb. 
 * La (les) batterie(s) devra(devront) tenir un fort courant de démarrage, idéalement les 1000A que la batterie plomb peut délivrer.  
 
+Mais attentions, Rod Collins mentionne plusieurs points importants dans l'utilisation de batterie Lithium dans un engin/avec un moteur thermique.
+* Il est important d'éviter la coupure de la batterie pendant l'utilisation de l'engin. En effet, si le pack batterie se coupe, tout le courant généré par l'alternateur doit circuler "ailleurs" et génère une grosse surtention, qui risque de casser d'autres ensembles. IL faut donc que la batterie ne soie pas chargée au maximum et soit bien équilibrée. A défaut il faudrait éviter que la batterie entre en protection mais génère plutôt un warning pour couper l'alternateur ou protéger le réseau
+* Il est aussi très important de 
 
 8cellules sur [www.nkon.nl](http://www.nkon.nl/) :
 1)[Catl LF173 Prismatic 173Ah - LiFePO4 - 3.2V B-grade/3,2kg à 74€
