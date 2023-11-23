@@ -1,8 +1,9 @@
 Welcome to the SolarBattery wiki!
 
-L'idée est de faire une batterie de 3~4kw pour backuper une chaudière pouvant consommer 3kw crête en cas de coupure EDF, mais aussi assez légère pour démarrer une pelle mécanique. 
+L'idée est de faire une batterie de 3~4kw pour backuper une chaudière pouvant consommer 3kw crête en cas de coupure EDF, mais aussi assez légère pour démarrer une pelle mécanique.
+
 Mais avant tout, merci à Will Prowse et Rod Collins qui expliquent beaucoup sur leur sites. Il faudra bien lire les 2 !!!
-> [https://www.youtube.com/@WillProwse ](https://www.youtube.com/@WillProwse ) et [https://marinehowto.com/lifepo4-batteries-on-boats/](https://marinehowto.com/lifepo4-batteries-on-boats/)
+[https://www.youtube.com/@WillProwse ](https://www.youtube.com/@WillProwse ) et [https://marinehowto.com/lifepo4-batteries-on-boats/](https://marinehowto.com/lifepo4-batteries-on-boats/)
 
 La batterie dans la pelleteuse est aujourd'hui une 73314756
 
