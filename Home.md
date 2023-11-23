@@ -5,7 +5,11 @@ L'idée est de faire une batterie de 3~4kw pour backuper une chaudière pouvant 
 Mais avant tout, merci à Will Prowse et Rod Collins qui expliquent beaucoup sur leur sites. Il faudra bien lire les 2 !!!
 [https://www.youtube.com/@WillProwse ](https://www.youtube.com/@WillProwse ) et [https://marinehowto.com/lifepo4-batteries-on-boats/](https://marinehowto.com/lifepo4-batteries-on-boats/)
 
-La batterie dans la pelleteuse est aujourd'hui une 73314756
+Quelques critères et spécifications donc :
+* La batterie doit être à base de LiFePo4 pour ses aspects sécurités, mais aussi pour pouvoir avoir plus d'énergie pour moins lourd.
+* Pour pouvoir complètement  
+`La batterie dans la pelleteuse est aujourd'hui une 73314756```
+
 
 
 
