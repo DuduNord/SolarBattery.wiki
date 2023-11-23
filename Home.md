@@ -16,7 +16,9 @@ Mais attentions, Rod Collins mentionne plusieurs points importants dans l'utilis
 * Il est aussi très important de ne pas laisser l'alternateur charger la batterie sans protection. En effet, l'alternateur va fournir indéfiniement un courant maximum à la batterie (due à la forme de la tension de charge très plate du LiFePo4) et va surchaufer jusqu'à casser. Il faut donc ajouter un chargeur DC/DC qui permettra de limiter le courant de charge de la batterie, courant réglé selon ce que peut fournir l'alternateur. 
 
 **Combien pourrait couter cette batterie LiFePo4 ?**
-Pour faire une batteire 24V, il faut 8 cellules en série. Pour tenir le courant et la puissance, il faudra en mettre 
+
+Pour faire une batterie 24V, il faut 8 cellules en série. Pour tenir le courant et la puissance, il faudra mettre certainement plusieurs cellules en parallèle (prismatiques, plus simple à monter) ou même sur X batteries différentes.
+
 8cellules sur [www.nkon.nl](http://www.nkon.nl/) :
 1)[Catl LF173 Prismatic 173Ah - LiFePO4 - 3.2V B-grade/3,2kg à 74€
 2)CALB L194F130A Prismatic 130Ah - LiFePO4 - 3.2V B-grade/2,3kg à 53€
