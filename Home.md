@@ -5,7 +5,7 @@ L'idée est de faire une batterie de 3~4kw pour backuper une chaudière pouvant 
 Mais avant tout, merci à Will Prowse et Rod Collins qui expliquent beaucoup sur leur sites. Il faudra bien lire les 2 !!!
 [https://www.youtube.com/@WillProwse ](https://www.youtube.com/@WillProwse ) et [https://marinehowto.com/lifepo4-batteries-on-boats/](https://marinehowto.com/lifepo4-batteries-on-boats/)
 
-Quelques critères et spécifications donc :
+**Quelques critères et spécifications donc :**
 * La batterie doit être à base de LiFePo4 pour ses aspects sécurités, mais aussi pour pouvoir avoir plus d'énergie dans un pack batterie moins lourd.
 * Pour pouvoir complètement  remplacer la batterie plomp du véhicule, chaque batterie LiFePo4 devra être une 24V pour pouvoir être mise en parralèle sans soucis. 
 * La batterie dans la pelleteuse est aujourd'hui une 73314756 (une 12V-135Ah-1000CCA). La marque Varta en propose une à 235€ sur internet, elle coutait 239€ en 2017. Cela fait un pack complet pour 470€ environ en polmb. 
@@ -13,7 +13,9 @@ Quelques critères et spécifications donc :
 
 Mais attentions, Rod Collins mentionne plusieurs points importants dans l'utilisation de batterie Lithium dans un engin/avec un moteur thermique.
 * Il est important d'éviter la coupure de la batterie pendant l'utilisation de l'engin. En effet, si le pack batterie se coupe, tout le courant généré par l'alternateur doit circuler "ailleurs" et génère une grosse surtention, qui risque de casser d'autres ensembles. IL faut donc que la batterie ne soie pas chargée au maximum et soit bien équilibrée. A défaut il faudrait éviter que la batterie entre en protection mais génère plutôt un warning pour couper l'alternateur ou protéger le réseau
-* Il est aussi très important de 
+* Il est aussi très important de ne pas laisser l'alternateur charger la batterie sans protection. En effet, l'alternateur va fournir indéfiniement un courant maximum à la batterie (due à la forme de la tension de charge très plate du LiFePo4) et va surchaufer jusqu'à casser. Il faut donc ajouter un chargeur DC/DC qui permettra de limiter le courant de charge de la batterie, courant réglé selon ce que peut fournir l'alternateur. 
+
+**Combien pourrait couter cette batterie LiFePo4 ? **
 
 8cellules sur [www.nkon.nl](http://www.nkon.nl/) :
 1)[Catl LF173 Prismatic 173Ah - LiFePO4 - 3.2V B-grade/3,2kg à 74€
